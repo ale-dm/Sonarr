@@ -12,8 +12,9 @@ Mira `fork/SIGUIENTES_PASOS.md` y las issues y PR abiertas. Propón hasta tres t
 
 ## 1. Entender
 
+- Empieza con una línea: «Lo preparo y se lo encargo al `programador`». Tú no editas ficheros del proyecto, ni aunque el cambio sea pequeño.
 - Con número: `gh issue view -R ale-dm/Sonarr <n> --comments`. Si está cerrada o ya tiene PR, dilo y para. Sin número: crea la issue con la skill `idea`.
-- Pregunta, en un solo mensaje, solo lo que cambie el resultado. Si no cabe en una PR, propón las partes.
+- Pregunta, en un solo mensaje, solo lo que cambie el resultado. Si no cabe en una PR, para y usa la skill `planear`.
 
 ## 2. Encargar
 
@@ -25,6 +26,7 @@ Contexto: <decisiones tomadas y dónde empezar>
 Skills: git-pr<, las técnicas que toquen>
 Hecho cuando:
 - <criterio comprobable>
+- Casos, los que toquen: sin datos, error o sin conexión · primera carga · cancelar, volver atrás o repetir · datos guardados de antes · sin permiso
 - Pasa lo que dice «Comprobar» en AGENTS.md, con un test del caso que podría romperlo si hay tests
 - El cambio está en fork/CHANGELOG.md y, si hay que probarlo a mano, en fork/planificacion/TAREAS.md
 No toques: <límites>
